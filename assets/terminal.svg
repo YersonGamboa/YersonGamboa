@@ -1,0 +1,40 @@
+<svg width="1100" height="190" viewBox="0 0 1100 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1100" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C0E1B"/>
+      <stop offset="1" stop-color="#0A1720"/>
+    </linearGradient>
+    <linearGradient id="line" x1="50" y1="0" x2="1040" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1098" height="188" rx="18" fill="url(#panel)" stroke="#30364D" stroke-width="2"/>
+  <rect x="1" y="1" width="1098" height="39" rx="18" fill="#15182A"/>
+  <rect x="1" y="22" width="1098" height="18" fill="#15182A"/>
+  <circle cx="25" cy="20" r="6" fill="#FF5F57"/>
+  <circle cx="46" cy="20" r="6" fill="#FEBC2E"/>
+  <circle cx="67" cy="20" r="6" fill="#28C840"/>
+  <text x="550" y="25" text-anchor="middle" fill="#78839C" font-family="JetBrains Mono,Consolas,monospace" font-size="13">yerson@portfolio ~ focus</text>
+
+  <g font-family="JetBrains Mono,Consolas,monospace" font-size="18">
+    <text x="38" y="76" fill="#DDE4F4">
+      <tspan fill="#A855F7">$</tspan><tspan dx="10">whoami</tspan>
+      <animate attributeName="opacity" values="0;1;1" keyTimes="0;.14;1" dur="5s" repeatCount="indefinite"/>
+    </text>
+    <text x="60" y="108" fill="#AAB5CE">
+      IT Engineering student building across disciplines.
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.18;.34;1" dur="5s" repeatCount="indefinite"/>
+    </text>
+    <text x="38" y="146" fill="#DDE4F4">
+      <tspan fill="#22D3EE">$</tspan><tspan dx="10">focus --now</tspan>
+      <animate attributeName="opacity" values="0;0;0;1;1" keyTimes="0;.28;.43;.57;1" dur="5s" repeatCount="indefinite"/>
+    </text>
+    <text x="270" y="146" fill="url(#line)">clean code · full-stack · networks · databases
+      <animate attributeName="opacity" values="0;0;0;0;1;1" keyTimes="0;.43;.55;.66;.78;1" dur="5s" repeatCount="indefinite"/>
+    </text>
+    <rect x="856" y="132" width="10" height="20" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
