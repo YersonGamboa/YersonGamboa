@@ -1,0 +1,77 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090B18"/>
+      <stop offset="0.52" stop-color="#12112A"/>
+      <stop offset="1" stop-color="#071B26"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="125" y1="0" x2="990" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7"/>
+      <stop offset="0.52" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="glowPurple">
+      <stop stop-color="#A855F7" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan">
+      <stop stop-color="#22D3EE" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" stroke="#FFFFFF" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="358" rx="28" fill="url(#bg)" stroke="url(#accent)" stroke-opacity=".72" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="358" rx="28" fill="url(#grid)"/>
+  <circle cx="180" cy="30" r="225" fill="url(#glowPurple)">
+    <animate attributeName="opacity" values=".45;.8;.45" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1080" cy="320" r="250" fill="url(#glowCyan)">
+    <animate attributeName="opacity" values=".35;.72;.35" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <g opacity=".75">
+    <path d="M76 78H160L190 108H260" stroke="url(#accent)" stroke-width="2"/>
+    <circle cx="76" cy="78" r="5" fill="#A855F7">
+      <animate attributeName="r" values="4;7;4" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="260" cy="108" r="4" fill="#22D3EE"/>
+    <path d="M1010 250H1080L1115 215" stroke="url(#accent)" stroke-width="2"/>
+    <circle cx="1115" cy="215" r="5" fill="#22D3EE">
+      <animate attributeName="r" values="4;7;4" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="84" y="102" fill="#B9C1D9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="5">INFORMATION TECHNOLOGY</text>
+  <text x="80" y="174" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="750" letter-spacing="1">Yerson Gamboa</text>
+  <rect x="82" y="195" width="660" height="4" rx="2" fill="url(#accent)">
+    <animate attributeName="width" values="100;660;660" keyTimes="0;.65;1" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="84" y="246" fill="#DCE3F4" font-family="JetBrains Mono,Consolas,monospace" font-size="22">
+    <tspan fill="#A855F7">&gt;</tspan>
+    <tspan dx="10">engineering practical solutions</tspan>
+    <tspan fill="#22D3EE">_</tspan>
+    <animate attributeName="opacity" values=".55;1;.55" dur="3s" repeatCount="indefinite"/>
+  </text>
+  <text x="84" y="292" fill="#909BB5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Software • Web • Databases • Networks</text>
+  <text x="84" y="322" fill="#707C99" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16">UTN · Liberia, Guanacaste, Costa Rica</text>
+
+  <g transform="translate(905 78)">
+    <circle cx="110" cy="110" r="92" fill="#0A1020" stroke="url(#accent)" stroke-width="2.5"/>
+    <circle cx="110" cy="110" r="105" stroke="#A855F7" stroke-opacity=".22" stroke-width="1.5" stroke-dasharray="8 13">
+      <animateTransform attributeName="transform" type="rotate" from="0 110 110" to="360 110 110" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="110" cy="5" r="6" fill="#22D3EE" filter="url(#softGlow)">
+      <animateTransform attributeName="transform" type="rotate" from="0 110 110" to="360 110 110" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="110" y="124" text-anchor="middle" fill="url(#accent)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="800">YG</text>
+    <text x="110" y="151" text-anchor="middle" fill="#7F8BA6" font-family="JetBrains Mono,Consolas,monospace" font-size="13" letter-spacing="3">BUILD • LEARN</text>
+  </g>
+</svg>
