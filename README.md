@@ -2,118 +2,41 @@
   <img src="./assets/header.svg" width="100%" alt="Yerson Gamboa — Information Technology Engineering"/>
 </div>
 
-<br/>
+# Hola, soy Yerson Gamboa 🇨🇷
 
-<div align="center">
+Estudiante de **Ingeniería en Tecnologías de Información en la Universidad Técnica Nacional (UTN), Costa Rica**. Desarrollo proyectos que conectan software, infraestructura y usuarios. Me gusta entender cómo funciona un sistema, medir su rendimiento y documentar las decisiones técnicas.
 
-**Building clear, useful technology — one project at a time.**  
-*Creando tecnología clara y útil, un proyecto a la vez.*
+## Tecnologías y conocimientos
 
-</div>
+| Área | Experiencia y herramientas |
+|---|---|
+| Desarrollo de software | Java, POO, MVC, NetBeans; fundamentos de C |
+| Web | HTML, CSS, JavaScript, Node.js |
+| Bases de datos | SQL, MySQL, modelado relacional y consultas |
+| Infraestructura | Configuración y administración de servidores, Windows y Linux, virtualización y máquinas virtuales |
+| Redes | TCP/IP, direccionamiento, VLAN, routing, OSPF, NAT, ACL y Cisco Packet Tracer |
+| Desarrollo colaborativo | Git, GitHub, documentación y pruebas |
 
-## About me
+![Java, C, JavaScript, Node.js, HTML, CSS, MySQL, Git, GitHub, Linux](https://skillicons.dev/icons?i=java,c,js,nodejs,html,css,mysql,git,github,linux&theme=dark)
 
-I'm an **Information Technology Engineering student at Universidad Técnica Nacional (UTN)** in Costa Rica. My goal is to grow as a versatile IT professional who understands how software, data, networks, and users connect.
+## Proyecto destacado
 
-I enjoy turning requirements into practical solutions, documenting the process, and improving each project beyond simply making it work.
+### [Vextralis](https://github.com/YersonGamboa/Vextralis)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Extensión modular para Minecraft SMP/PvP sobre el motor Soulshale, con código nativo Rust, autenticación local, viajes, clanes, economía y controles PvP. Proyecto experimental desarrollado con asistencia de IA; he configurado y probado el servidor, validado funciones, dirigido mejoras y realizado mediciones de carga en mi equipo.
 
-### What I build
+- Herramienta de pruebas de carga en **JavaScript / Node.js**, con Mineflayer y reportes CSV.
+- Prueba local documentada con **20 bots y un jugador**: 20 TPS y 446.6 MiB de RAM del servidor en una sesión concreta.
+- Código, licencia Apache-2.0, documentación, resultados y limitaciones disponibles en el repositorio.
 
-- Object-oriented applications with Java
-- Responsive web interfaces
-- Relational database solutions
-- Network configurations and simulations
+## Actualmente aprendiendo
 
-</td>
-<td width="50%" valign="top">
+- **Rust:** desarrollo de sistemas y extensiones nativas, lectura de código, compilación y pruebas.
+- **Aplicaciones móviles:** formación universitaria en desarrollo móvil; ampliando conocimientos de interfaces y arquitectura.
+- **Rendimiento y seguridad de servidores:** perfilado, automatización, diseño de pruebas y buenas prácticas.
 
-### How I work
+## English summary
 
-- Clear structure and documentation
-- Practical problem-solving
-- Continuous learning
-- Careful, honest technical growth
+IT Engineering student at UTN, Costa Rica. Familiar with Java, web development, JavaScript/Node.js, relational databases, networking, server administration and virtualization. Currently learning Rust and mobile application development through coursework and practical projects. Vextralis is my experimental server plugin project and includes transparent load-test documentation.
 
-</td>
-</tr>
-</table>
-
-## Technology toolkit
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,html,css,js,mysql,git,github,linux,vscode&theme=dark" alt="Java, Python, HTML, CSS, JavaScript, MySQL, Git, GitHub, Linux and Visual Studio Code"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/NetBeans-1B6AC6?style=flat-square&logo=apachenetbeanside&logoColor=white" alt="NetBeans"/>
-  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Packet Tracer"/>
-  <img src="https://img.shields.io/badge/Virtual_Machines-7C3AED?style=flat-square&logo=virtualbox&logoColor=white" alt="Virtual Machines"/>
-</div>
-
-## Current focus
-
-<div align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Current learning focus shown in an animated terminal"/>
-</div>
-
-<table>
-<tr>
-<td align="center" width="25%"><strong>Software</strong><br/><sub>Java · OOP · Clean code</sub></td>
-<td align="center" width="25%"><strong>Web</strong><br/><sub>HTML · CSS · JavaScript</sub></td>
-<td align="center" width="25%"><strong>Data</strong><br/><sub>SQL · MySQL · SQL Server</sub></td>
-<td align="center" width="25%"><strong>Networks</strong><br/><sub>IP · VLANs · SSH</sub></td>
-</tr>
-</table>
-
-## Projects
-
-I'm rebuilding my portfolio from the ground up. New projects will appear here only when they include:
-
-- A clear purpose and problem statement
-- Organized source code
-- Setup and usage instructions
-- Screenshots or a working demonstration
-- Technical decisions and lessons learned
-
-> **Quality over quantity:** a few projects I can explain and defend are more valuable than many unfinished repositories.
-
-<details>
-<summary><strong>Leer mi perfil en español 🇨🇷</strong></summary>
-<br/>
-
-Soy estudiante de **Ingeniería en Tecnologías de Información en la Universidad Técnica Nacional (UTN)** de Costa Rica. Mi objetivo es desarrollarme como un profesional de TI versátil, capaz de comprender cómo se conectan el software, los datos, las redes y las necesidades de las personas.
-
-Me interesa transformar requerimientos en soluciones prácticas, documentar el proceso y mejorar cada proyecto más allá de simplemente hacerlo funcionar.
-
-Actualmente fortalezco mis conocimientos en:
-
-- Desarrollo de software con Java y programación orientada a objetos
-- Desarrollo web con HTML, CSS y JavaScript
-- Modelado relacional, MySQL y SQL Server
-- Direccionamiento IP, switching, VLAN, SSH y Cisco Packet Tracer
-- Git, GitHub, Linux, máquinas virtuales y buenas prácticas de documentación
-
-Estoy reconstruyendo mi portafolio desde cero. Cada nuevo proyecto será publicado con objetivos claros, código organizado, instrucciones, evidencia visual y una explicación de las decisiones técnicas.
-
-</details>
-
-<br/>
-
-<div align="center">
-
-### Let's build with purpose.
-
-<sub>Software · Web · Databases · Networks</sub>
-
-<br/><br/>
-
-![Profile last updated](https://img.shields.io/badge/Profile-Actively_growing-A855F7?style=for-the-badge&labelColor=111827)
-
-</div>
+[GitHub projects](https://github.com/YersonGamboa?tab=repositories) · [Vextralis](https://github.com/YersonGamboa/Vextralis)
